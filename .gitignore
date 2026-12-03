@@ -1,0 +1,13 @@
+# AWS / credenciais - nunca versionar
+.aws/
+*.pem
+*.key
+.env
+.env.*
+credentials
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
